@@ -453,8 +453,8 @@
                 "id": 692304064,
                 "language": "Assembly",
                 "license": null,
-                "last_commit": "2026-11-27T19:28:08Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-28T12:02:22Z",
+                "open_issues": 11,
                 "owner": "nitros9project",
                 "repo": "nitros9",
                 "stars": 53,
@@ -1260,7 +1260,7 @@
                 "open_issues": 0,
                 "owner": "mrgw454",
                 "repo": "CoCo-Pi",
-                "stars": 9,
+                "stars": 10,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:43:10.301Z"
@@ -1930,7 +1930,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:00:29.698Z",
+    "last_updated": "2026-11-28T21:54:48.807Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Tandy Color Computer development tools, software and resources.",
