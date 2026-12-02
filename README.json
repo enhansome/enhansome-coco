@@ -453,7 +453,7 @@
                 "id": 692304064,
                 "language": "Assembly",
                 "license": null,
-                "last_commit": "2026-11-30T21:09:20Z",
+                "last_commit": "2026-12-02T12:13:01Z",
                 "open_issues": 11,
                 "owner": "nitros9project",
                 "repo": "nitros9",
@@ -1256,7 +1256,7 @@
                 "id": 391392338,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-14T15:23:55Z",
+                "last_commit": "2026-12-01T18:31:12Z",
                 "open_issues": 0,
                 "owner": "mrgw454",
                 "repo": "CoCo-Pi",
@@ -1305,7 +1305,7 @@
                 "id": 691338838,
                 "language": "C",
                 "license": null,
-                "last_commit": "2026-11-27T19:58:34Z",
+                "last_commit": "2026-12-02T09:56:15Z",
                 "open_issues": 2,
                 "owner": "nitros9project",
                 "repo": "toolshed",
@@ -1930,7 +1930,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:13:34.437Z",
+    "last_updated": "2026-12-02T12:43:31.485Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Tandy Color Computer development tools, software and resources.",
